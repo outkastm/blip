@@ -1,0 +1,181 @@
+[en-us]
+name = "Blip (cli)"
+auth = "picogeeks"
+descript = "A lightweight internet speed test utility (TUI & command)."
+release_note = "Bundles Blip v0.11.1"
+important = "1. This is a CLI utility. Run via your preferred terminal (blip)<br/>2. Access the app frontend for additional info <a href="/blip-okm/">WebUI</a>"
+
+[de-de]
+name = "Blip (cli)"
+auth = "picogeeks"
+descript = "Ein leichtgewichtiges Internet-Geschwindigkeitstest-Dienstprogramm (TUI & Befehlszeile)."
+release_note = "Enthält Blip v0.11.1"
+important = "1. Dies ist ein CLI-Dienstprogramm. Führen Sie es über Ihr bevorzugtes Terminal aus (blip)<br/>2. Öffnen Sie das App-Frontend für weitere Informationen <a href="/blip-okm/">WebUI</a>"
+
+[es-es]
+name = "Blip (cli)"
+auth = "picogeeks"
+descript = "Una utilidad ligera de prueba de velocidad de Internet (TUI y línea de comandos)."
+release_note = "Incluye Blip v0.11.1"
+important = "1. Esta es una utilidad CLI. Ejecútala desde tu terminal preferido (blip)<br/>2. Accede a la interfaz de la aplicación para más información <a href="/blip-okm/">WebUI</a>"
+
+[fr-fr]
+name = "Blip (cli)"
+auth = "picogeeks"
+descript = "Un utilitaire léger de test de débit Internet (TUI et ligne de commande)."
+release_note = "Intègre Blip v0.11.1"
+important = "1. Il s'agit d'un utilitaire CLI. Exécutez-le dans votre terminal préféré (blip)<br/>2. Accédez à l'interface de l'application pour plus d'informations <a href="/blip-okm/">WebUI</a>"
+
+[hu-hu]
+name = "Blip (cli)"
+auth = "picogeeks"
+descript = "Könnyűsúlyú internetes sebességmérő segédprogram (TUI és parancssor)."
+release_note = "Tartalmazza a Blip v0.11.1 verziót"
+important = "1. Ez egy CLI-segédprogram. Futtassa a kedvenc termináljában (blip)<br/>2. További információkért nyissa meg az alkalmazás felületét <a href="/blip-okm/">WebUI</a>"
+
+[it-it]
+name = "Blip (cli)"
+auth = "picogeeks"
+descript = "Un'utility leggera per il test della velocità Internet (TUI e riga di comando)."
+release_note = "Include Blip v0.11.1"
+important = "1. Questa è un'utility CLI. Eseguila dal tuo terminale preferito (blip)<br/>2. Accedi al frontend dell'app per ulteriori informazioni <a href="/blip-okm/">WebUI</a>"
+
+[ja-jp]
+name = "Blip (cli)"
+auth = "picogeeks"
+descript = "軽量なインターネット速度測定ユーティリティ（TUI およびコマンドライン対応）。"
+release_note = "Blip v0.11.1 を同梱"
+important = "1. これは CLI ユーティリティです。お好みのターミナルから実行してください (blip)<br/>2. 詳細情報を見るにはアプリフロントエンドにアクセスしてください <a href="/blip-okm/">WebUI</a>"
+
+[ko-kr]
+name = "Blip (cli)"
+auth = "picogeeks"
+descript = "가벼운 인터넷 속도 측정 유틸리티(TUI 및 명령줄 지원)."
+release_note = "Blip v0.11.1 포함"
+important = "1. 이 앱은 CLI 유틸리티입니다. 원하는 터미널에서 실행하세요 (blip)<br/>2. 추가 정보는 앱 프론트엔드에서 확인하세요 <a href="/blip-okm/">WebUI</a>"
+
+[pl-pl]
+name = "Blip (cli)"
+auth = "picogeeks"
+descript = "Lekkie narzędzie do testowania prędkości Internetu (TUI i wiersz poleceń)."
+release_note = "Zawiera Blip v0.11.1"
+important = "1. To jest narzędzie CLI. Uruchom je w preferowanym terminalu (blip)<br/>2. Otwórz interfejs aplikacji, aby uzyskać dodatkowe informacje <a href="/blip-okm/">WebUI</a>"
+
+[pt-pt]
+name = "Blip (cli)"
+auth = "picogeeks"
+descript = "Um utilitário leve de teste de velocidade da Internet (TUI e linha de comandos)."
+release_note = "Inclui o Blip v0.11.1"
+important = "1. Este é um utilitário CLI. Execute-o no seu terminal preferido (blip)<br/>2. Aceda à interface da aplicação para mais informações <a href="/blip-okm/">WebUI</a>"
+
+[ru-ru]
+name = "Blip (cli)"
+auth = "picogeeks"
+descript = "Лёгкая утилита для измерения скорости Интернета (TUI и командная строка)."
+release_note = "Включает Blip v0.11.1"
+important = "1. Это CLI-утилита. Запускайте её в предпочитаемом терминале (blip)<br/>2. Откройте веб-интерфейс приложения для дополнительной информации <a href="/blip-okm/">WebUI</a>"
+
+[tr-tr]
+name = "Blip (cli)"
+auth = "picogeeks"
+descript = "Hafif bir internet hız testi yardımcı programı (TUI ve komut satırı)."
+release_note = "Blip v0.11.1 sürümünü içerir"
+important = "1. Bu bir CLI yardımcı programıdır. Tercih ettiğiniz terminal üzerinden çalıştırın (blip)<br/>2. Ek bilgiler için uygulama arayüzüne erişin <a href="/blip-okm/">WebUI</a>"
+
+[zh-cn]
+name = "Blip (cli)"
+auth = "picogeeks"
+descript = "一款轻量级的互联网测速实用工具（支持 TUI 交互界面与命令行）。"
+release_note = "内置 Blip v0.11.1"
+important = "1. 这是一个命令行（CLI）工具，请在您常用的终端中运行（blip）<br/>2. 访问应用前端以查看更多信息 <a href="/blip-okm/">WebUI</a>"
+
+[zh-hk]
+name = "Blip (cli)"
+auth = "picogeeks"
+descript = "一款輕量級的互聯網測速實用工具（支援 TUI 互動介面與命令列）。"
+release_note = "內置 Blip v0.11.1"
+important = "1. 這是一個命令列（CLI）工具，請在您偏好的終端機中執行（blip）<br/>2. 存取應用程式前端以查看更多資訊 <a href="/blip-okm/">WebUI</a>"
+
+[cs-cz]
+name = "Blip (cli)"
+auth = "picogeeks"
+descript = "Lehký nástroj pro měření rychlosti internetu (TUI a příkazová řádka)."
+release_note = "Obsahuje Blip v0.11.1"
+important = "1. Jedná se o CLI nástroj. Spusťte jej ve svém oblíbeném terminálu (blip)<br/>2. Otevřete rozhraní aplikace pro další informace <a href="/blip-okm/">WebUI</a>"
+
+[da-dk]
+name = "Blip (cli)"
+auth = "picogeeks"
+descript = "Et letvægts værktøj til test af internethastighed (TUI og kommandolinje)."
+release_note = "Indeholder Blip v0.11.1"
+important = "1. Dette er et CLI-værktøj. Kør det via din foretrukne terminal (blip)<br/>2. Åbn appens frontend for yderligere oplysninger <a href="/blip-okm/">WebUI</a>"
+
+[nl-nl]
+name = "Blip (cli)"
+auth = "picogeeks"
+descript = "Een lichtgewicht hulpprogramma voor internetsnelheidstests (TUI en opdrachtregel)."
+release_note = "Bevat Blip v0.11.1"
+important = "1. Dit is een CLI-hulpprogramma. Voer het uit via je favoriete terminal (blip)<br/>2. Open de app-frontend voor aanvullende informatie <a href="/blip-okm/">WebUI</a>"
+
+[nb-no]
+name = "Blip (cli)"
+auth = "picogeeks"
+descript = "Et lettvekts verktøy for hastighetstest av internett (TUI og kommandolinje)."
+release_note = "Inkluderer Blip v0.11.1"
+important = "1. Dette er et CLI-verktøy. Kjør det i din foretrukne terminal (blip)<br/>2. Åpne appens grensesnitt for mer informasjon <a href="/blip-okm/">WebUI</a>"
+
+[sv-se]
+name = "Blip (cli)"
+auth = "picogeeks"
+descript = "Ett lättviktigt verktyg för internethastighetstest (TUI och kommandorad)."
+release_note = "Innehåller Blip v0.11.1"
+important = "1. Detta är ett CLI-verktyg. Kör det via din föredragna terminal (blip)<br/>2. Öppna appens gränssnitt för ytterligare information <a href="/blip-okm/">WebUI</a>"
+
+[el-gr]
+name = "Blip (cli)"
+auth = "picogeeks"
+descript = "Ένα ελαφρύ βοηθητικό πρόγραμμα δοκιμής ταχύτητας διαδικτύου (TUI και γραμμή εντολών)."
+release_note = "Περιλαμβάνει το Blip v0.11.1"
+important = "1. Πρόκειται για εργαλείο CLI. Εκτελέστε το από το τερματικό της επιλογής σας (blip)<br/>2. Ανοίξτε το περιβάλλον της εφαρμογής για επιπλέον πληροφορίες <a href="/blip-okm/">WebUI</a>"
+
+[ro-ro]
+name = "Blip (cli)"
+auth = "picogeeks"
+descript = "Un utilitar ușor de testare a vitezei la internet (TUI și linie de comandă)."
+release_note = "Include Blip v0.11.1"
+important = "1. Acesta este un utilitar CLI. Rulează-l în terminalul preferat (blip)<br/>2. Accesează interfața aplicației pentru informații suplimentare <a href="/blip-okm/">WebUI</a>"
+
+[th-th]
+name = "Blip (cli)"
+auth = "picogeeks"
+descript = "เครื่องมือทดสอบความเร็วอินเทอร์เน็ตขนาดเบา (รองรับทั้ง TUI และคำสั่งเทอร์มินัล)"
+release_note = "รวม Blip v0.11.1"
+important = "1. นี่คือเครื่องมือแบบ CLI กรุณารันผ่านเทอร์มินัลที่คุณต้องการ (blip)<br/>2. เปิดหน้าเว็บแอปเพื่อดูข้อมูลเพิ่มเติม <a href="/blip-okm/">WebUI</a>"
+
+[vi-vn]
+name = "Blip (cli)"
+auth = "picogeeks"
+descript = "Tiện ích kiểm tra tốc độ Internet gọn nhẹ (hỗ trợ cả TUI và dòng lệnh)."
+release_note = "Đóng gói kèm Blip v0.11.1"
+important = "1. Đây là tiện ích dòng lệnh (CLI). Hãy chạy qua trình terminal bạn ưa thích (blip)<br/>2. Truy cập giao diện ứng dụng để xem thêm thông tin <a href="/blip-okm/">WebUI</a>"
+
+[id-id]
+name = "Blip (cli)"
+auth = "picogeeks"
+descript = "Utilitas uji kecepatan internet yang ringan (TUI dan baris perintah)."
+release_note = "Menyertakan Blip v0.11.1"
+important = "1. Ini adalah utilitas CLI. Jalankan melalui terminal pilihan Anda (blip)<br/>2. Buka antarmuka aplikasi untuk informasi tambahan <a href="/blip-okm/">WebUI</a>"
+
+[ar-sa]
+name = "Blip (cli)"
+auth = "picogeeks"
+descript = "أداة خفيفة لاختبار سرعة الإنترنت (واجهة طرفية TUI وسطر أوامر)."
+release_note = "يتضمن Blip الإصدار v0.11.1"
+important = "1. هذه أداة سطر أوامر (CLI). قم بتشغيلها عبر الطرفية المفضلة لديك (blip)<br/>2. افتح واجهة التطبيق لمزيد من المعلومات <a href="/blip-okm/">WebUI</a>"
+
+[he-il]
+name = "Blip (cli)"
+auth = "picogeeks"
+descript = "כלי קל משקל לבדיקת מהירות אינטרנט (ממשק טרמינל TUI ושורת פקודה)."
+release_note = "כולל את Blip גרסה v0.11.1"
+important = "1. זהו כלי שורת פקודה (CLI). הפעל אותו דרך הטרמינל המועדף עליך (blip)<br/>2. פתח את ממשק היישום למידע נוסף <a href="/blip-okm/">WebUI</a>"
